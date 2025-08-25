@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Code Breaker -- The Array Heist</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>🕵️ Code Breaker -- The Array Heist</h1>
+  <div id="game-info">
+    <div>Level: <span id="level">1</span></div>
+    <div id="timer-box">Time left: <span id="timer">60</span>s</div>
+    <div>Secret Pattern: <span id="secret-pattern">?</span></div>
+  </div>
+  <div id="array-container"></div>
+  <div id="panel">
+    <input id="insert-value" type="number" min="0" max="9" placeholder="Value (0-9)">
+    <input id="insert-index" type="number" min="0" max="9" placeholder="Index (0-9)">
+    <button onclick="insertAtIndex()">Insert</button>
+    <input id="delete-index" type="number" min="0" max="9" placeholder="Index (0-9)">
+    <button onclick="deleteAtIndex()">Delete</button>
+    <input id="search-pattern" type="text" placeholder="Pattern (e.g. 2,1,4)">
+    <button onclick="searchPattern()">Search</button>
+    <button onclick="resetArray()">Reset</button>
+    <button onclick="nextLevel()">Next Level</button>
+  </div>
+  <div id="feedback"></div>
+  <audio id="beep" src="https://cdn.pixabay.com/audio/2022/03/15/audio_fe7ed6efd8.mp3"></audio>
+  <audio id="error" src="https://cdn.pixabay.com/audio/2022/03/15/audio_3c14cb398d.mp3"></audio>
+  <audio id="victory" src="https://cdn.pixabay.com/audio/2022/08/20/audio_133072b96b.mp3"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
